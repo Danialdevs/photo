@@ -1,0 +1,11 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/kiosk": "pages/kiosk.js",
+  "/monitor": "pages/monitor.js",
+  "/api/photos": "pages/api/photos.js",
+  "/admin": "pages/admin.js",
+  "/api/photo": "pages/api/photo.js"
+}
